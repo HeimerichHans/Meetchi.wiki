@@ -22,7 +22,9 @@ C'est une entreprise co-fondée par Clément LAYMAJOUX et HeimerichHans.
 
 Clément Laymajoux est un étudiant en dernière année d'école d'ingénieur à l'Institut d'Informatique Industrielle de Limoges (3iL). Pendant son cursus académique, il a développé un application mobile en utilisant le framework Flutter. Il a notamment développé une application mobile de [générateur de plats fonctionnant avec l'API de ChatGPT](https://github.com/LaymajouxClement/flavor_hive). 
 
-Clément apporte une polyvalence précieuse à l'équipe en occupant plusieurs rôles clés. En tant que designer et graphiste, il excelle dans la création d'interfaces utilisateur esthétiques et conviviales. En tant que développeur mobile, il maîtrise les technologies modernes pour la création d'applications mobiles performantes. De plus, en tant que développeur web spécialisé dans les API, il contribue à la mise en place des fonctionnalités essentielles pour l'intégration des services de l'entreprise. Sa passion pour la technologie et son engagement à rester à la pointe des nouvelles tendances en font un atout précieux pour l'équipe.
-
+Durant le développement de cette application il occupera les postes de:
+* co-fondateur de l'application
+* Designer / Graphiste
+* Développeur
 
 ## HeimerichHans
