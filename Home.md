@@ -8,6 +8,8 @@ _Brise la glace sans te brûler_
 
 * [Meetchi.](#Meetchi)
   * [À propos](#à-propos)
+  * [Clément LAYMAJOUX](#clément-laymajoux)
+  * [Romain CHABERT](#romain-chabert)
 
 ## À propos
 **Meetchi.** est une application mobile de rencontre développé par l'entreprise **Flirtup**.
@@ -16,8 +18,8 @@ _Brise la glace sans te brûler_
  
 C'est une entreprise co-fondée par Clément LAYMAJOUX et Romain CHABERT.
 
-### [Clément LAYMAJOUX](https://github.com/LaymajouxClement)
+## [Clément LAYMAJOUX](https://github.com/LaymajouxClement)
 
 
 
-### Romain CHABERT
+## Romain CHABERT
