@@ -35,4 +35,4 @@ Parmi mes réalisations les plus notables, j'ai conçu deux applications Android
 
 Après mes études, j'ai développé une seconde application axée sur la sécurité informatique, offrant un chiffrement de texte robuste en utilisant l'algorithme AES-256. La protection des données étant une préoccupation majeure dans notre monde connecté, cette application vise à garantir la confidentialité des communications et des informations sensibles.
 
-Je vous invite à découvrir plus en détail mes projets et réalisations sur ma page GitHub(https://github.com/HeimerichHans/).
+Je vous invite à découvrir plus en détail mes projets et réalisations sur ma page GitHub [Profil personnel](https://github.com/HeimerichHans/).
