@@ -2,6 +2,7 @@
 <img width="60" alt="Ice" src="https://github.com/HeimerichHans/Meetchi./assets/46050340/0a3fc132-b55c-4a33-bff8-6069c80e224a">
 
 Meetchi.
+_Brise la glace sans te brûler_
 
 ## Table des matières
 
@@ -26,7 +27,7 @@ C'est une entreprise co-fondée par Clément LAYMAJOUX et Romain CHABERT.
 
 ## Meetchi. Qu'est-ce que c'est ?
 
-Meetchi. est une application de rencontre originale. Envie de rencontrer de vraies personnes sans qu'on te pose de lapin? Cette application est faite pour toi. 
+Meetchi. est une application de rencontre originale. 
 
 ## Pourquoi Meetchi. ?
 
@@ -42,12 +43,19 @@ Lorsque vous recevez la notification d'un match et que vous cliquerez dessus, vo
 
 En effet, l'application est totalement anonyme, jusqu'au moment du match afin de :
 * garder votre vie privée en sécurité 
-* éviter les faux comptes
-* 
+* éviter les faux profils
+
+### Rencontre
+
+Le but pour les personnes "matchés" étant de se rencontrer le seul moyen à leur disposition est un système de froid ou chaud en fonction de la distance les séparant. Pour les aider à se retrouver, à intervalle régulier l'application invitera à tour de rôle un des deux participants à prendre une photo de la caméra frontale et de la caméra arrière du téléphone.
+
+### Fin de la rencontre
+
+Afin de confirmer la rencontre, l'un des deux participant recevra un code QR que l'autre devra scanner ou entrer manuellement afin de valider que les personnes se sont bel et bien rencontrées. Cela ajoutera automatiquement la personne aux contacts de l'application. De plus, la discussion sera activé avec cette personne.
 
 ## Détails des fonctionnalités
 
-### 
+* ### t
 
 
  
