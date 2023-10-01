@@ -22,4 +22,6 @@ _Brise la glace sans te brûler_
  
 C'est une entreprise co-fondée par Clément LAYMAJOUX et Romain CHABERT.
 
-## Brève histoire
+### Clément LAYMAJOUX 
+
+### Romain CHABERT
