@@ -14,7 +14,7 @@ _Brise la glace sans te brûler_
 
 ## Base de donnée
 
-
+La solution choisie est PostgreSQL, une base de données relationnelle open source. Pour en savoir plus sur notre architecture de base de donnée, consultez ce lien vers le [wiki Meetchi_BDD](https://github.com/HeimerichHans/Meetchi_BDD/wiki/Meetchi_BDD).
 
 ## À propos
 **Meetchi.** est une application mobile de rencontre développé par l'entreprise **Flirtup**.
