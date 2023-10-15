@@ -4,6 +4,8 @@ Meetchi. est une application de rencontre originale.
 
 ## Pourquoi Meetchi. ?
 
+Meetchi offre une expérience de rencontre unique grâce à son jeu de chaud-froid basé sur la géolocalisation. En mettant en avant les points d'intérêt locaux, l'application encourage des rencontres authentiques en connectant les gens avec des intérêts communs. Le suspense est préservé puisque les utilisateurs ne découvrent la photo de leur match qu'après avoir accepté la connexion, favorisant ainsi des rencontres basées sur la personnalité plutôt que sur l'apparence. Avec Meetchi, vous pouvez vivre des expériences de rencontres amusantes et significatives tout en éliminant les faux profils.
+
 ## Meetchi. Comment ça marche ?
 
 ### Système de "matchs"
