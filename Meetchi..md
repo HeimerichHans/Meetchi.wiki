@@ -14,7 +14,7 @@ Le système de match de Meetchi. repose sur plusieurs éléments clés pour enco
 
 **Géolocalisation** : L'application utilise la géolocalisation pour identifier les utilisateurs à proximité. Cela permet de mettre en relation des personnes qui se trouvent être proche, favorisant ainsi des rencontres pratiques et potentiellement plus significatives.
 
-**Anonymat initial** : Une caractéristique distinctive de Meetchi. est que les utilisateurs ne voient pas la photo de leur match avant d'accepter la connexion. Cela met l'accent sur la personnalité et les centres d'intérêt plutôt que sur l'apparence, favorisant des rencontres plus authentiques.
+**Anonymat initial** : Une caractéristique distinctive de Meetchi. est que les utilisateurs ne voient pas la photo de leur match avant d'accepter la connexion. Cela met l'accent sur la personnalité et les centres d'intérêt plutôt que sur l'apparence, favorisant des rencontres plus authentiques. Seule une biographie et les informations clés de la personne sont visibles pour l'utilisateur initialement.
 
 **Jeu de chaud-froid** : Meetchi. intègre un jeu de chaud-froid pour initier les rencontres physique. Cette approche ludique crée de l'excitation et rend les rencontres plus amusantes. Elle doit être effectuer après l'acceptation d'un match. Elle permet de débloqué le "Match" et ajouté la personne à ses contacts.
 
