@@ -36,3 +36,13 @@ Le but pour les personnes "matchés" étant de se rencontrer le seul moyen à le
 
 Afin de confirmer la rencontre, l'un des deux participant recevra un code QR que l'autre devra scanner ou entrer manuellement afin de valider que les personnes se sont bel et bien rencontrées. Cela ajoutera automatiquement la personne aux contacts de l'application. De plus, la discussion sera activé avec cette personne.
 
+## Qui est la cible ?
+
+### Premier déploiement
+
+Dans un premier temps on limite l'application à une petite zone géographique (UQAC) afin de tester le fonctionnent
+
+![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/4624aba0-70cb-4eba-bcef-8175eb19b612)
+
+![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/16c6aa2b-34ed-4090-81d9-2505b1de5cdf)
+
