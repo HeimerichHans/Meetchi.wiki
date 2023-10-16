@@ -16,7 +16,7 @@ Le système de match de Meetchi. repose sur plusieurs éléments clés pour enco
 
 **Anonymat initial** : Une caractéristique distinctive de Meetchi. est que les utilisateurs ne voient pas la photo de leur match avant d'accepter la connexion. Cela met l'accent sur la personnalité et les centres d'intérêt plutôt que sur l'apparence, favorisant des rencontres plus authentiques. Seule une biographie et les informations clés de la personne sont visibles pour l'utilisateur initialement.
 
-**Jeu de chaud-froid** : Meetchi. intègre un jeu de chaud-froid pour initier les rencontres physique. Cette approche ludique crée de l'excitation et rend les rencontres plus amusantes. Elle doit être effectuer après l'acceptation d'un match. Elle permet de débloqué le "Match" et ajouté la personne à ses contacts.
+**Jeu de chaud-froid** : Meetchi. intègre un jeu de chaud-froid pour initier les rencontres physique. Cette approche ludique crée de l'excitation et rend les rencontres plus amusantes. Elle doit être effectuer après l'acceptation d'un match. La fin du jeu chaud-froid permet d'ajouter la personne à ses contacts.
 
 En combinant la géolocalisation, le jeu de chaud-froid,  et l'anonymat initial, Meetchi. vise à créer un environnement de rencontre unique qui favorise des connexions réelles et significatives entre les utilisateurs.
 
