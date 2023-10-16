@@ -77,3 +77,7 @@ Point fort :
 
 Point faible : 
 - Le nombre d'utilisateurs peut être moins élevé que sur d'autres applications de rencontres, ce qui peut limiter les options de correspondance. De plus, certaines personnes peuvent trouver le modèle de "premier pas" restrictif.
+
+### Wireframe
+
+https://www.figma.com/file/hO2zZzWcIUKQ8rqdPDVs2M/MAQUETTE?type=design&node-id=14%3A142&mode=design&t=nFmbQgzejWPC8mTZ-1
