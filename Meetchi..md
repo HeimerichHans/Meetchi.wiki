@@ -12,7 +12,7 @@ Meetchi. offre une expérience de rencontre unique grâce à son jeu de chaud-fr
 
 Le système de match de Meetchi. repose sur plusieurs éléments clés pour encourager des rencontres authentiques et engageantes :
 
-Géolocalisation : L'application utilise la géolocalisation pour identifier les utilisateurs à proximité. Cela permet de mettre en relation des personnes qui se trouvent être proche, favorisant ainsi des rencontres pratiques et potentiellement plus significatives.
+**Géolocalisation** : L'application utilise la géolocalisation pour identifier les utilisateurs à proximité. Cela permet de mettre en relation des personnes qui se trouvent être proche, favorisant ainsi des rencontres pratiques et potentiellement plus significatives.
 
 Jeu de chaud-froid : Meetchi. intègre un jeu de chaud-froid pour initier les rencontres.  Cette approche ludique crée de l'excitation et rend les rencontres plus amusantes.
 
