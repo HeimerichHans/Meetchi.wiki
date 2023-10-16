@@ -69,3 +69,11 @@ Point faible :
 - Meetic propose des fonctionnalités de base gratuites, mais pour accéder à toutes les fonctionnalités, il faut souscrire à un abonnement payant, ce qui peut s'avérer coûteux pour certains utilisateurs.
 
 - Certaines personnes considèrent que l'interface de l'application est un peu datée par rapport à certaines autres applications de rencontres plus récentes, ce qui peut affecter l'expérience utilisateur.
+
+### Bumble
+
+Point fort : 
+- Bumble permet aux femmes de faire le premier pas, ce qui donne aux utilisatrices plus de contrôle sur leurs rencontres. L'application met également l'accent sur la sécurité en vérifiant les profils par des photos.
+
+Point faible : 
+- Le nombre d'utilisateurs peut être moins élevé que sur d'autres applications de rencontres, ce qui peut limiter les options de correspondance. De plus, certaines personnes peuvent trouver le modèle de "premier pas" restrictif.
