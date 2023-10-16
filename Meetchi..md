@@ -46,3 +46,24 @@ Dans un premier temps on limite l'application à une petite zone géographique (
 
 ![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/16c6aa2b-34ed-4090-81d9-2505b1de5cdf)
 
+Mais par la suite l'objectif est un déploiement global.
+
+## Nos compétiteur ?
+
+### Tinder
+
+Point fort : Tinder est très populaire et dispose d'une grande base d'utilisateurs, offrant ainsi un large éventail de profils. Son interface simple et son système de "swipe" rendent la recherche de correspondances rapide et facile.
+
+Point faible : En raison de sa popularité, Tinder peut attirer un grand nombre de faux profils ou de personnes non sérieuses. De plus, l'accent mis sur les photos peut parfois minimiser l'importance des intérêts et de la personnalité.
+
+### Meetic
+
+Point fort : 
+- Meetic possède une grande base d'utilisateurs en Europe, offrant un large éventail de profils et augmentant les chances de trouver des correspondances potentielles.
+
+- Meetic organise régulièrement des événements locaux, offrant aux utilisateurs la possibilité de se rencontrer en personne, ce qui favorise des rencontres plus authentiques.
+
+Point faible : 
+- Meetic propose des fonctionnalités de base gratuites, mais pour accéder à toutes les fonctionnalités, il faut souscrire à un abonnement payant, ce qui peut s'avérer coûteux pour certains utilisateurs.
+
+- Certaines personnes considèrent que l'interface de l'application est un peu datée par rapport à certaines autres applications de rencontres plus récentes, ce qui peut affecter l'expérience utilisateur.
