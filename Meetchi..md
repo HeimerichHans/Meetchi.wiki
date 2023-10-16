@@ -20,7 +20,7 @@ Le système de match de Meetchi. repose sur plusieurs éléments clés pour enco
 
 En combinant la géolocalisation, le jeu de chaud-froid,  et l'anonymat initial, Meetchi. vise à créer un environnement de rencontre unique qui favorise des connexions réelles et significatives entre les utilisateurs.
 
-### Système de "Swipe"
+### Fonctionnement du système de "Swipe"
 
 Le système de Swipe de Meetchi. se distingue par sa simplicité et sa focalisation sur la personnalité. Lorsque les utilisateurs parcourent les profils des personnes à proximité, ils ne voient pas de photos, mais uniquement une biographie, les points d'intérêt et les goûts de la personne. En utilisant cette information, les utilisateurs peuvent faire un "swipe" vers la gauche pour indiquer leur désintérêt ou vers la droite pour montrer son intérêt pour un autre utilisateur, une notification est automatiquement envoyée à cette personne. Cette notification propose de démarrer un jeu de chaud-froid. L'utilisateur doit attendre la réponse de la personne avant de pouvoir continuer de "Swipe". 
 
