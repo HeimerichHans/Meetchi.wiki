@@ -20,15 +20,15 @@ Le système de match de Meetchi. repose sur plusieurs éléments clés pour enco
 
 En combinant la géolocalisation, le jeu de chaud-froid,  et l'anonymat initial, Meetchi. vise à créer un environnement de rencontre unique qui favorise des connexions réelles et significatives entre les utilisateurs.
 
-### Acceptation d'un "match"
+### Système de "Swipe"
 
-Lorsque vous recevez la notification d'un match et que vous cliquerez dessus, vous serez envoyé vers une page de l'application demandant si vous êtes disponible. Dans le cas ou vous êtes indisponible, ou vous ne voulez pas faire de rencontre pour le moment vous pouvez annuler. Si vous accepter la rencontre vous devrez vous prendre en photo (en mode selfie) afin de découvrir le **profil** de la personne "matché".
+Le système de Swipe de Meetchi. se distingue par sa simplicité et sa focalisation sur la personnalité. Lorsque les utilisateurs parcourent les profils des personnes à proximité, ils ne voient pas de photos, mais uniquement une biographie, les points d'intérêt et les goûts de la personne. En utilisant cette information, les utilisateurs peuvent faire un "swipe" vers la gauche pour indiquer leur désintérêt ou vers la droite pour montrer son intérêt pour un autre utilisateur, une notification est automatiquement envoyée à cette personne. Cette notification propose de démarrer un jeu de chaud-froid. L'utilisateur doit attendre la réponse de la personne avant de pouvoir continuer de "Swipe". 
 
-En effet, l'application est totalement anonyme, jusqu'au moment du match afin de :
-* garder votre vie privée en sécurité 
-* éviter les faux profils
+### Acceptation d'un "Match"
 
-### Rencontre
+Lorsqu'une personne reçoit un match, un délai lui est accordé pour donner son accord. Si elle n'est pas immédiatement disponible, elle a la possibilité de mettre la rencontre en attente, libérant ainsi l'autre utilisateur. Elle pourra réactiver le match ultérieurement, dès qu'elle sera disponible pour poursuivre la connexion. Cette flexibilité permet d'adapter les rencontres à l'emploi du temps de chacun, tout en préservant la possibilité de se connecter plus tard.
+
+### Mécanisme du jeu de Chaud Froid
 
 Le but pour les personnes "matchés" étant de se rencontrer le seul moyen à leur disposition est un système de froid ou chaud en fonction de la distance les séparant. Pour les aider à se retrouver, à intervalle régulier l'application invitera à tour de rôle un des deux participants à prendre une photo de la caméra frontale et de la caméra arrière du téléphone.
 
@@ -36,4 +36,3 @@ Le but pour les personnes "matchés" étant de se rencontrer le seul moyen à le
 
 Afin de confirmer la rencontre, l'un des deux participant recevra un code QR que l'autre devra scanner ou entrer manuellement afin de valider que les personnes se sont bel et bien rencontrées. Cela ajoutera automatiquement la personne aux contacts de l'application. De plus, la discussion sera activé avec cette personne.
 
-## Détails des fonctionnalités
