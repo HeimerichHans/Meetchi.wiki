@@ -52,9 +52,11 @@ Mais par la suite l'objectif est un déploiement global.
 
 ### Tinder
 
-Point fort : Tinder est très populaire et dispose d'une grande base d'utilisateurs, offrant ainsi un large éventail de profils. Son interface simple et son système de "swipe" rendent la recherche de correspondances rapide et facile.
+Point fort : 
+- Tinder est très populaire et dispose d'une grande base d'utilisateurs, offrant ainsi un large éventail de profils. Son interface simple et son système de "swipe" rendent la recherche de correspondances rapide et facile.
 
-Point faible : En raison de sa popularité, Tinder peut attirer un grand nombre de faux profils ou de personnes non sérieuses. De plus, l'accent mis sur les photos peut parfois minimiser l'importance des intérêts et de la personnalité.
+Point faible : 
+- En raison de sa popularité, Tinder peut attirer un grand nombre de faux profils ou de personnes non sérieuses. De plus, l'accent mis sur les photos peut parfois minimiser l'importance des intérêts et de la personnalité.
 
 ### Meetic
 
