@@ -80,7 +80,7 @@ Point faible :
 
 ### Wireframe
 
-https://www.figma.com/file/hO2zZzWcIUKQ8rqdPDVs2M/MAQUETTE?type=design&node-id=14%3A142&mode=design&t=nFmbQgzejWPC8mTZ-1
+https://www.figma.com/proto/hO2zZzWcIUKQ8rqdPDVs2M/MAQUETTE?type=design&node-id=15-98&t=atWhrjjvGS3jBcga-1&scaling=scale-down&page-id=14%3A142&starting-point-node-id=15%3A62&mode=design
 
 ## Base de donnée
 
