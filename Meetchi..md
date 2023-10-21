@@ -78,6 +78,18 @@ Point fort :
 Point faible : 
 - Le nombre d'utilisateurs peut être moins élevé que sur d'autres applications de rencontres, ce qui peut limiter les options de correspondance. De plus, certaines personnes peuvent trouver le modèle de "premier pas" restrictif.
 
+### UserFlow
+
+
+
+### Happy Path
+
+
+
+### Croquis
+
+
+
 ### Wireframe
 
 Démarrage de l’application:
