@@ -81,3 +81,7 @@ Point faible :
 ### Wireframe
 
 https://www.figma.com/file/hO2zZzWcIUKQ8rqdPDVs2M/MAQUETTE?type=design&node-id=14%3A142&mode=design&t=nFmbQgzejWPC8mTZ-1
+
+## Base de donnée
+
+La solution choisie pour la gestion de la base de données est PostgreSQL. PostgreSQL est un système de gestion de base de données relationnelle open source réputé pour sa fiabilité, ses performances élevées et sa flexibilité. Il est largement utilisé dans le monde de l'informatique en raison de ses fonctionnalités avancées, de sa conformité aux normes SQL et de sa capacité à gérer des charges de travail complexes. Pour en savoir plus sur notre architecture de base de donnée, consultez ce lien vers le [Wiki Meetchi_BDD](https://github.com/HeimerichHans/Meetchi_BDD/wiki/Home).
