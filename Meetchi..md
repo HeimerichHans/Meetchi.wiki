@@ -80,12 +80,16 @@ Point faible :
 
 ### Wireframe
 
+Démarrage de l’application:
 ![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/bea9cc9b-5bfb-4034-a557-17f3e0537368) ![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/65b39f03-1f28-4eb4-b531-fc18961ae240)
 
+Swipe des profil:
 ![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/2465b0f0-acd6-4195-b3e5-32b8185c65d7)
 
+Envoie d'un selfie:
 ![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/99f6f548-65a7-4d68-83b5-6c08c7b3ef42)
 
+Envoie photo de notre position:
 ![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/c6b66591-1c8c-46a9-87c6-ea97a9b401c3)
 
 https://www.figma.com/proto/hO2zZzWcIUKQ8rqdPDVs2M/MAQUETTE?type=design&node-id=15-98&t=atWhrjjvGS3jBcga-1&scaling=scale-down&page-id=14%3A142&starting-point-node-id=15%3A62&mode=design
