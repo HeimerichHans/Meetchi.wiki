@@ -42,9 +42,9 @@ Afin de confirmer la rencontre, l'un des deux participant recevra un code QR que
 
 Dans un premier temps on limite l'application à une petite zone géographique (UQAC) afin de tester le fonctionnent
 
-![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/4624aba0-70cb-4eba-bcef-8175eb19b612)
+![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/4948ecea-2bcb-4f1b-a7ff-5f2e029c09e0)
 
-![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/16c6aa2b-34ed-4090-81d9-2505b1de5cdf)
+![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/23746a1e-fa9a-48d6-a9ad-ff240891380e)
 
 Mais par la suite l'objectif est un déploiement global.
 
