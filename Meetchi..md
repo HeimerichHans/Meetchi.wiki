@@ -88,7 +88,17 @@ Point faible :
 
 ### Croquis
 
+Page des rencontre et acceptation d'une rencontre:
 
+![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/5c4b837c-97c3-4e83-8ad1-5ba3c4d2be06)![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/ecafbe76-eb12-4221-8d36-001662110dcd)
+
+Chaud ou Froid et QRcode pour enregistrer un contact:
+
+![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/3fe7458e-6e35-44ab-b5b3-f4ec10b36c92)![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/8120fe7f-fd3e-4f26-abb3-dabd125ac174)![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/5f7f4658-281d-49db-a8a7-2887b557ddd1)
+
+Messagerie:
+
+![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/c8f77534-7ab2-417e-9e05-9da583564d67)![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/36139c1b-7526-4616-9045-1f0aea692999)
 
 ### Wireframe
 
