@@ -80,7 +80,7 @@ Point faible :
 
 ### Wireframe
 
-![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/bea9cc9b-5bfb-4034-a557-17f3e0537368) [image](https://github.com/HeimerichHans/Meetchi/assets/119802995/65b39f03-1f28-4eb4-b531-fc18961ae240)
+![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/bea9cc9b-5bfb-4034-a557-17f3e0537368) ![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/65b39f03-1f28-4eb4-b531-fc18961ae240)
 
 ![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/2465b0f0-acd6-4195-b3e5-32b8185c65d7)
 
