@@ -84,7 +84,7 @@ Point faible :
 
 ### Happy Path
 
-
+<img width="1468" alt="happy_path" src="https://github.com/HeimerichHans/Meetchi/assets/46050340/d007b89d-1ac7-4028-ac2b-6940070779cb">
 
 ### Croquis
 
