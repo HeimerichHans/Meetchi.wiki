@@ -80,7 +80,7 @@ Point faible :
 
 ### UserFlow
 
-
+<img width="2010" alt="APP INFO" src="https://github.com/HeimerichHans/Meetchi/assets/119802995/0c3db47e-28b5-474b-b8c8-36aace3ca28b">
 
 ### Happy Path
 
