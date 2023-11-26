@@ -26,4 +26,10 @@ Nous vous remercions de votre coopération.
 
 ## Évolution du concept d’application
 
+### Actualité à la page d'acceuil
+
+### Multiplicité des types de connexion
+
+### Passage de PostgreSQL à Firebase
+
 ## Fonctionnalité
