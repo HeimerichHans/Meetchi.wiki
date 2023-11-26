@@ -8,9 +8,9 @@ Il est impératif d'ajouter le SHA1 approprié aux autorisations Firebase. Le no
 
 Pour ce faire, veuillez suivre les étapes ci-dessous :
 
-    Ouvrez le projet compilé avec Gradle.
-    Accédez à l'interface Gradle.
-    Exécutez la commande suivante : gradle signingReport.
+1. Ouvrez le projet compilé avec Gradle.
+2. Accédez à l'interface Gradle.
+3. Exécutez la commande suivante : gradle signingReport.
 
 Une fois le SHA1 obtenu, il est nécessaire de nous le faire parvenir afin que nous puissions l'ajouter au service Firebase.
 
