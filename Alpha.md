@@ -18,6 +18,8 @@ Pour ce faire, veuillez suivre les étapes ci-dessous :
 
 3. Exécutez la commande suivante : gradle signingReport.
 
+![image](https://github.com/HeimerichHans/Meetchi/assets/119802995/ed28db70-1e32-46c7-9343-68134f02d08a)
+
 Une fois le SHA1 obtenu, il est nécessaire de nous le faire parvenir afin que nous puissions l'ajouter au service Firebase.
 
 Nous vous remercions de votre coopération.
