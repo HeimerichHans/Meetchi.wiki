@@ -54,4 +54,20 @@ Les options incluent désormais l'authentification Google, qui permet aux utilis
 Ce changement a été motivé par la nécessité d'optimiser la gestion des données et d'améliorer la performance globale de l'application. En abandonnant la structure traditionnelle de base de données relationnelle offerte par PostgreSQL, nous avons adopté Firebase. Cette transition nous a permis de simplifier notre architecture, de gagner en agilité, et d'offrir une expérience utilisateur plus réactive et fluide. Firebase nous a également fourni des outils robustes pour l'authentification des utilisateurs, la gestion des fichiers, et d'autres fonctionnalités clés, renforçant ainsi notre capacité à fournir une application mobile performante et innovante.
 
 
-## Fonctionnalité
+## Fonctionnalités
+
+A ce jour nous avons développé ces différentes fonctionnalités:
+* Création de l'interface de connexion (Google / Facebook / mail - mot de passe)
+* Création de l'interface d'inscription
+* Création d'un SplashScreen (au démarrage de l'application)
+* Création de la barre de navigation (BottomNavigationBar)
+* Ajout d'un bouton de déconnexion
+* Modification des informations du profil
+
+| Connexion | Connexion/Inscription | Inscription| Navigation|
+|---------|---------|---------|---------|
+| <img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/3a5ad758-aec9-49cb-9659-a3886d5a8ecd" width="200">|<img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/d9f6111b-4413-4827-80a7-1dba7bc87578" width="200">   | <img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/f37740c1-8c3a-42a9-bfea-f70b32c5f913" width="200"> |  <img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/54af2342-1afd-4ee2-8ad0-3c77dd9e4078" width="200">|
+| <img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/7cd780c2-a6c1-435a-b82b-67eb234136d0" width="200">| <img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/133715ff-04e5-42a0-b130-85c8c17cbcc2" width="200">  | <img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/ea292cc2-1325-424e-a933-33451359bb24" width="200">  | <img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/29ddfe12-697a-4b6d-b0d9-a4d32e201147" width="200">|
+| <img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/8e34a370-f22d-4669-8d8b-395a4a2c328a" width="200"> | | <img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/7d27c0f1-40bb-4166-b286-265650565e1e" width="200"> | <img src="https://github.com/HeimerichHans/Meetchi/assets/46050340/e7de7569-e280-4f6b-abbd-6816441209b6" width="200">|
+
+
