@@ -1,6 +1,6 @@
 # Alpha
 
-Lien vers le dépot Alpha: https://github.com/HeimerichHans/Meetchi/tree/Plrototype_Alpha_0.1.0.0
+Lien vers le dépot Alpha: https://github.com/HeimerichHans/Meetchi/tree/Prototype_Alpha_0.1.0.0
 
 ## Avis Important : Veuillez lire attentivement avant de procéder
 
