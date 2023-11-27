@@ -1,5 +1,7 @@
 # Alpha
 
+Lien vers le dépot Alpha: https://github.com/HeimerichHans/Meetchi/tree/Plrototype_Alpha_0.1.0.0
+
 ## Avis Important : Veuillez lire attentivement avant de procéder
 
 L'utilisation de cette application nécessite une connexion sécurisée avec les services Firebase pour garantir la confidentialité et la sécurité de vos données, ainsi que pour permettre l'utilisation de nos services. Nous tenons à vous informer que le processus de compilation indépendante de l'APK n'est pas pris en charge par Firebase et peut entraîner des erreurs d'authentification.
@@ -22,7 +24,7 @@ Pour ce faire, veuillez suivre les étapes ci-dessous :
 
 Une fois le SHA1 obtenu, il est nécessaire de nous le faire parvenir afin que nous puissions l'ajouter au service Firebase.
 
-Nous vous remercions de votre coopération.
+Nous vous remercions de votre compréhension.
 
 ## Évolution du concept d’application
 
