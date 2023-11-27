@@ -24,7 +24,7 @@ Pour ce faire, veuillez suivre les étapes ci-dessous :
 
 Une fois le SHA1 obtenu, il est nécessaire de nous le faire parvenir afin que nous puissions l'ajouter au service Firebase.
 
-Un APK pré-compilé à était mis à disposition.
+Un APK pré-compilé à était mis à disposition: https://github.com/HeimerichHans/Meetchi/blob/Prototype_Alpha_0.1.0.0/meetchi.zip
 
 Nous vous remercions de votre compréhension.
 
