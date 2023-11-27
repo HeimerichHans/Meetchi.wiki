@@ -57,6 +57,8 @@ Les options incluent désormais l'authentification Google, qui permet aux utilis
 
 Ce changement a été motivé par la nécessité d'optimiser la gestion des données et d'améliorer la performance globale de l'application. En abandonnant la structure traditionnelle de base de données relationnelle offerte par PostgreSQL, nous avons adopté Firebase. Cette transition nous a permis de simplifier notre architecture, de gagner en agilité, et d'offrir une expérience utilisateur plus réactive et fluide. Firebase nous a également fourni des outils robustes pour l'authentification des utilisateurs, la gestion des fichiers, et d'autres fonctionnalités clés, renforçant ainsi notre capacité à fournir une application mobile performante et innovante.
 
+Base de données SQL : https://github.com/HeimerichHans/Meetchi_BDD/tree/develop
+Wiki de la base de données : https://github.com/HeimerichHans/Meetchi_BDD/wiki
 
 ## Fonctionnalités
 
