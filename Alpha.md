@@ -24,6 +24,8 @@ Pour ce faire, veuillez suivre les étapes ci-dessous :
 
 Une fois le SHA1 obtenu, il est nécessaire de nous le faire parvenir afin que nous puissions l'ajouter au service Firebase.
 
+Un APK pré-compilé à était mis à disposition.
+
 Nous vous remercions de votre compréhension.
 
 ## Évolution du concept d’application
