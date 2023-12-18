@@ -4,6 +4,8 @@ Lien vers le dépot Finale: https://github.com/HeimerichHans/Meetchi/tree/Versio
 
 ## Évolution du concept d’application
 
+Pendant la période qui s'est écoulée entre la phase alpha et la version finale, aucune évolution conceptuelle n'a été entreprise, l'accent ayant été mis exclusivement sur le développement exhaustif des fonctionnalités préalablement définies.
+
 ## Fonctionnalités
 
 ### [MTC-28] Ajout interface de Swipe
