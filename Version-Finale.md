@@ -11,5 +11,9 @@ Pendant la période qui s'est écoulée entre la phase alpha et la version final
 ### [MTC-28] Ajout interface de Swipe
 ### [MTC-39] Page d'attente d'acceptation et notification Swipe droite
 ### [MTC-38] Ajout activité photo avec upload sur firebase storage
+L'une des fonctionnalités développée a été d'intégrer l'API CameraX à notre application et d'envoyer l'image prise au serveur, dans le cas ici , firebase storage.
+L'image ci-dessous montre l'intégration de l'image avant l'upload sur le seveur:
+![unnamed](https://github.com/HeimerichHans/Meetchi/assets/46050340/ab4394fb-128f-4fb4-af31-0696a297f4db)
 
-## Test d'utilisabilité
+Archivage des photos dans Firebase Storage:
+![unnamed](https://github.com/HeimerichHans/Meetchi/assets/46050340/f34df934-fec7-4368-90d8-73b1e1610ef1)
