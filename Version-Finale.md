@@ -9,7 +9,14 @@ Pendant la période qui s'est écoulée entre la phase alpha et la version final
 ## Fonctionnalités
 
 ### [MTC-28] Ajout interface de Swipe
+
+L'intégration d'une Card avec des effets d'offset qui ce mette à jour sur chaque recomposition.
+![Capture d'écran 2023-12-17 225535](https://github.com/HeimerichHans/Meetchi/assets/119802995/e65feb80-f6fc-4480-aae3-7a28b0109ca9)
+
 ### [MTC-39] Page d'attente d'acceptation et notification Swipe droite
+
+
+
 ### [MTC-38] Ajout activité photo avec upload sur firebase storage
 L'une des fonctionnalités développée a été d'intégrer l'API CameraX à notre application et d'envoyer l'image prise au serveur, dans le cas ici , firebase storage.
 L'image ci-dessous montre l'intégration de l'image avant l'upload sur le seveur:
