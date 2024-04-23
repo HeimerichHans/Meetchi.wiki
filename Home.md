@@ -10,7 +10,7 @@ _Brise la glace sans te brûler_
   * [Présentation de l'entreprise](#présentation-de-lentreprise)
   * [Base de donnée](#base-de-donnée)
   * [Clément LAYMAJOUX](#clément-laymajoux)
-  * [HeimerichHans (Romain)](#heimerichhans)
+  * [HeimerichHans](#heimerichhans)
 
 ## Présentation de l'entreprise
 
