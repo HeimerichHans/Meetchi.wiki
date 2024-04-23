@@ -31,7 +31,7 @@ Durant le développement de cette application il occupera les postes de:
 
 ## [HeimerichHans](https://github.com/HeimerichHans/) 
 
-HeimerichHans (Romain), un étudiant en ingénierie passionné de l'Institut d'Ingénieur Informatique de Limoges (3IL). Mon parcours académique m'a permis de développer des compétences dans le domaine du développement d'applications Android en utilisant le framework .NET.
+HeimerichHans, un étudiant en ingénierie passionné de l'Institut d'Ingénieur Informatique de Limoges (3IL). Mon parcours académique m'a permis de développer des compétences dans le domaine du développement d'applications Android en utilisant le framework .NET.
 
 Parmi mes réalisations les plus notables, j'ai conçu deux applications Android remarquables. La première application, que j'ai développée pendant mon parcours scolaire, avait pour objectif de démontrer ma maîtrise du développement avec le framework .NET. Il s'agit d'un lecteur vidéo qui combine une interface utilisateur intuitive avec une prise en charge polyvalente des formats vidéo.
 
